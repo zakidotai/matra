@@ -1,7 +1,21 @@
+# CUSTOM BIG FILES
+*.bin
+*.pth
+*.pt
+matra_data/
+*.DS_Store
+*err*
+*out*
+*.whl
+*baseline_comparison*
+*.ipynb_checkpoints*
+*8_Solid_State_Ionics*
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
+*keys.txt
 
 # C extensions
 *.so
@@ -193,6 +207,9 @@ cython_debug/
 
 # PyPI configuration file
 .pypirc
+
+# Sphinx
+docs/_build/
 
 # Cursor
 #  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to

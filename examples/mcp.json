@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "matra": {
+      "command": "python",
+      "args": ["-m", "matra", "mcp"],
+      "env": {
+        "CROSSREF_EMAIL": "you@example.com",
+        "ELSEVIER_API_KEYS": "key1,key2",
+        "MATRA_DATA_DIR": "./matra_data",
+        "MATRA_CUDA_DEVICE": "0"
+      }
+    }
+  }
+}
